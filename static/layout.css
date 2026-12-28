@@ -1,0 +1,101 @@
+/* Sayfa iskeleti: header, navigasyon, içerik alanları ve footer */
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 18px max(5%, calc((100% - 1100px) / 2));
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #26352d;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.brand-mark {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e8eee8;
+  color: var(--green);
+  font-size: 13px;
+}
+
+.site-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+
+.site-header nav a {
+  color: #435248;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.site-header nav a:hover,
+.site-header nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.page {
+  width: min(100% - 40px, 960px);
+  margin: 0 auto;
+  padding: 52px 0 64px;
+}
+
+.welcome {
+  max-width: 760px;
+  padding: 20px 0 38px;
+}
+
+.article > h1 {
+  margin-bottom: 14px;
+}
+
+.article > .lead {
+  margin-bottom: 28px;
+}
+
+.article section {
+  margin: 32px 0;
+}
+
+.plain-section {
+  max-width: 800px;
+}
+
+.plain-section p {
+  color: #455149;
+}
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 20px;
+  padding: 20px max(5%, calc((100% - 960px) / 2));
+  border-top: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.site-footer a {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-footer p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
